@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <img class="logo-img" src="https://upload.wikimedia.org/wikipedia/commons/5/53/Pok%C3%A9_Ball_icon.svg"
+                    alt="Pokeball icon">
+                <h1>Pokédex</h1>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <aside  class="sidebar">
+            <h2>Filter by Type</h2>
+            <div id="filter-buttons" class="filter-buttons-container">
+                <button class="filter-btn type-all active" data-type="all">All</button>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <div id="loader">
+                <p>Fetching Pokémon...</p>
+            </div>
+            <div id="pokedex-container" class="pokedex-grid">
+            </div>
+        </main>
+    </div>
+
+    <div id="pokemon-modal-overlay" class="modal-overlay hidden">
+        <div id="pokemon-modal-content" class="modal-content">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
